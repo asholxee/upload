@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Файловое Хранилище</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="icon">📁</span>
+                Файловое Хранилище
+            </h1>
+            <p class="subtitle">Загружайте, храните и управляйте своими файлами</p>
+        </header>
+
+        <section class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">☁️</div>
+                <h2>Перетащите файлы сюда</h2>
+                <p>или</p>
+                <label for="fileInput" class="upload-button">
+                    Выберите файлы
+                    <input type="file" id="fileInput" multiple hidden>
+                </label>
+                <p class="upload-hint">Максимальный размер файла: 50 МБ</p>
+            </div>
+
+            <div class="progress-container" id="progressContainer" style="display: none;">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText">Загрузка...</p>
+            </div>
+        </section>
+
+        <section class="files-section">
+            <div class="section-header">
+                <h2>Мои файлы</h2>
+                <button class="refresh-button" id="refreshButton">
+                    <span class="refresh-icon">🔄</span>
+                    Обновить
+                </button>
+            </div>
+
+            <div class="files-grid" id="filesGrid">
+                <div class="loading">Загрузка файлов...</div>
+            </div>
+        </section>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
